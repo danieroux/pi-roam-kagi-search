@@ -1,0 +1,9 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "kagi",
+	"version": "0.1.0",
+	"title": "Kagi",
+	"description": "Kagi Search and Extract through the official Kagi APIs, with the API key kept in Pi's vault.",
+	"icon": "search",
+	"requires": ["pi.harness", "pi.secrets"]
+}
